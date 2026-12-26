@@ -4,8 +4,6 @@ SQL analysis of six months of retail sales (January to June 2024), looking at wh
 
 SuperMart is a fictional retailer and the data is a practice dataset, which is not included here.
 
-![Revenue and profit margin by category and region](images/category_and_region.png)
-
 ## Results
 
 | Measure | Value |
@@ -15,6 +13,24 @@ SuperMart is a fictional retailer and the data is a practice dataset, which is n
 | Estimated profit | £140,675 |
 | Profit margin | 19.0% |
 | Average order value | £3,694 |
+
+## Dashboard
+
+The charts were built in Data Studio and presented in Canva.
+
+### Product categories
+![Profit and revenue by product category](images/category_performance.png)
+
+Revenue in this chart is before discounts.
+
+### Regions
+![Revenue and profit by region, with observations and recommendations](images/regional_performance.png)
+
+### Sales reps
+![Revenue and profit by sales rep](images/sales_rep_performance.png)
+
+### Months
+![Monthly revenue and profit, January to June 2024](images/monthly_performance.png)
 
 ## Key findings
 
